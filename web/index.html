@@ -110,6 +110,22 @@
       margin: 6px 0;
     }
 
+    .promo {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      margin: 20px 0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #070c14;
+    }
+
+    .promo:focus-visible {
+      outline: 2px solid var(--accent-strong);
+      outline-offset: 3px;
+    }
+
     .book-section {
       margin-top: 20px;
     }
@@ -285,6 +301,12 @@
       finger strength, pulling power, and endurance.
     </p>
 
+    <video class="promo" id="video" controls playsinline preload="none" width="1920" height="1080"
+      poster="crimpdeq-promo.jpg" aria-label="Crimpdeq in 75 seconds: what it does, the app, and the platform">
+      <source src="crimpdeq-promo.mp4" type="video/mp4">
+      <a href="crimpdeq-promo.mp4">Watch the Crimpdeq video</a>
+    </video>
+
     <ul class="summary">
       <li>Open-source <a href="https://github.com/crimpdeq/crimpdeq-firmware" target="_blank" rel="noopener
         noreferrer">firmware</a> written in Rust.</li>
@@ -321,8 +343,9 @@
     <section class="book-section" aria-labelledby="app-heading">
       <h2 class="book-heading" id="app-heading">Crimpdeq App</h2>
       <p class="book-text">
-        The Crimpdeq App lets you connect to, test, and calibrate your Crimpdeq. It is not intended for training.
-        For training sessions, use the Tindeq Progressor or Frez apps.
+        The Crimpdeq App shows your force live, guides warm-ups and workouts, tracks benchmarks for each hand, and
+        keeps your training history on your device. It also calibrates your Crimpdeq. You can train with the Tindeq
+        Progressor and Frez apps too.
       </p>
       <p class="book-text">
         See the
