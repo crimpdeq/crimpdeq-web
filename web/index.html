@@ -173,26 +173,26 @@
 
     .specs-layout {
       display: grid;
-      grid-template-columns: 280px 1fr;
+      grid-template-columns: 260px 1fr;
       gap: 32px;
       align-items: center;
     }
 
     .photo {
       margin: 0 auto;
-      max-width: 280px;
+      max-width: 210px;
     }
 
     .photo img {
       display: block;
       width: 100%;
       height: auto;
-      border: 1px solid var(--border);
-      border-radius: 14px;
+      filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.45));
     }
 
     .photo figcaption {
-      margin-top: 8px;
+      margin-top: 12px;
+      text-align: center;
       color: var(--muted);
       font-size: 0.9rem;
     }
@@ -411,7 +411,7 @@
       <h2 class="book-heading" id="specs-heading">Key specs</h2>
       <div class="specs-layout">
         <figure class="photo">
-          <img src="crimpdeq-v4.jpg" width="900" height="1260" loading="lazy"
+          <img src="crimpdeq-v4.webp" width="624" height="1058" loading="lazy"
             alt="A blue 3D-printed Crimpdeq V4 with a metal ring at the top and another at the bottom">
           <figcaption>Crimpdeq V4</figcaption>
         </figure>
