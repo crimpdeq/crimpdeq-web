@@ -171,6 +171,58 @@
       line-height: 1.6;
     }
 
+    .specs-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .photo {
+      margin: 0 auto;
+      max-width: 210px;
+    }
+
+    .photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.45));
+    }
+
+    .photo figcaption {
+      margin-top: 12px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .specs {
+      margin: 0;
+    }
+
+    .specs div {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .specs div:last-child {
+      border-bottom: 0;
+    }
+
+    .specs dt {
+      color: var(--muted);
+    }
+
+    .specs dd {
+      margin: 0;
+      font-weight: 600;
+      text-align: right;
+    }
+
     .app-actions {
       margin-top: 14px;
     }
@@ -285,6 +337,10 @@
         padding: 24px;
       }
 
+      .specs-layout {
+        grid-template-columns: 1fr;
+      }
+
       .actions {
         flex-direction: column;
       }
@@ -338,9 +394,10 @@
         noreferrer">PCB</a> and <a href="https://github.com/crimpdeq/crimpdeq-case" target="_blank" rel="noopener
         noreferrer">3D printable case</a> design.</li>
       <li>Bluetooth Low Energy communication.</li>
-      <li>Works with the <a href="https://tindeq.com/" target="_blank" rel="noopener noreferrer">Tindeq Progressor</a>
-        and <a href="https://www.frez.app/en" target="_blank" rel="noopener noreferrer">Frez</a> apps on iOS and
-        Android.
+      <li>Works with the <a href="https://app.crimpdeq.com" target="_blank" rel="noopener noreferrer">Crimpdeq App</a>
+        on Android, Windows, macOS, Linux, and the web, and with the
+        <a href="https://tindeq.com/" target="_blank" rel="noopener noreferrer">Tindeq Progressor</a> and
+        <a href="https://www.frez.app/en" target="_blank" rel="noopener noreferrer">Frez</a> apps on iOS and Android.
       </li>
     </ul>
 
@@ -349,6 +406,43 @@
       feel free to email me at <a href="mailto:sergio.gasquez@gmail.com">sergio.gasquez@gmail.com</a> and we can
       discuss other options.
     </p>
+
+    <section class="book-section" aria-labelledby="specs-heading">
+      <h2 class="book-heading" id="specs-heading">Key specs</h2>
+      <div class="specs-layout">
+        <figure class="photo">
+          <img src="crimpdeq-v4.webp" width="624" height="1058" loading="lazy"
+            alt="A blue 3D-printed Crimpdeq V4 with a metal ring at the top and another at the bottom">
+          <figcaption>Crimpdeq V4</figcaption>
+        </figure>
+        <dl class="specs">
+          <div>
+            <dt>Measures up to</dt>
+            <dd>150 kg (1500 N)</dd>
+          </div>
+          <div>
+            <dt>Precision</dt>
+            <dd>0.05 kg up to 99 kg,<br>0.1 kg above</dd>
+          </div>
+          <div>
+            <dt>Readings</dt>
+            <dd>20 to 1000 per second</dd>
+          </div>
+          <div>
+            <dt>Size (V4)</dt>
+            <dd>87 × 50.5 × 26.3 mm</dd>
+          </div>
+          <div>
+            <dt>Battery (V4)</dt>
+            <dd>800 mAh, USB-C charging</dd>
+          </div>
+          <div>
+            <dt>Sleeps by itself</dt>
+            <dd>After 4 min without a connection</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
     <section class="book-section" aria-labelledby="book-heading">
       <h2 class="book-heading" id="book-heading">Crimpdeq Book</h2>
