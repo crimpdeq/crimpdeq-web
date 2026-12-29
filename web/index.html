@@ -8,7 +8,20 @@
   <meta name="description"
     content="Crimpdeq is an open-source portable digital force sensor for climbers to measure finger strength, pulling power, and endurance.">
   <link rel="icon" type="image/png" href="Logo_no-bg.png">
-  <title>Crimpdeq</title>
+  <title>Crimpdeq: open-source force sensor for climbing</title>
+  <link rel="canonical" href="https://crimpdeq.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Crimpdeq">
+  <meta property="og:url" content="https://crimpdeq.com/">
+  <meta property="og:title" content="Crimpdeq: open-source force sensor for climbing">
+  <meta property="og:description"
+    content="Measure, train and evaluate your finger strength with a portable force sensor you can build yourself.">
+  <meta property="og:image" content="https://crimpdeq.com/crimpdeq-promo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="A green Crimpdeq force sensor next to its name">
+  <meta name="twitter:card" content="summary_large_image">
   <style>
     @import url("https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 
@@ -147,15 +160,18 @@
       margin-top: 8px;
     }
 
-    .note {
-      margin: 20px 0 0;
-      padding: 12px 16px;
-      color: var(--text);
+    .contact {
+      margin-top: 24px;
+      padding: 20px;
       background: rgba(79, 195, 247, 0.08);
       border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 12px;
-      line-height: 1.6;
+      border-radius: 14px;
+      scroll-margin-top: 20px;
+    }
+
+    .contact .contact-address {
+      margin-top: 12px;
+      text-align: center;
     }
 
     .app-actions {
@@ -168,6 +184,10 @@
       gap: 12px;
       flex-wrap: wrap;
       justify-content: center;
+    }
+
+    .hero-actions {
+      margin: 24px 0;
     }
 
     .btn {
@@ -307,6 +327,13 @@
       <a href="crimpdeq-promo.mp4">Watch the Crimpdeq video</a>
     </video>
 
+    <div class="actions hero-actions">
+      <a class="btn btn-primary" href="https://book.crimpdeq.com" target="_blank" rel="noopener noreferrer">
+        Build your own
+      </a>
+      <a class="btn btn-secondary" href="#contact">Ask me for one</a>
+    </div>
+
     <ul class="summary">
       <li>Open-source <a href="https://github.com/crimpdeq/crimpdeq-firmware" target="_blank" rel="noopener
         noreferrer">firmware</a> written in Rust.</li>
@@ -320,11 +347,22 @@
       </li>
     </ul>
 
-    <p class="note">
-      ⚠️ <strong>Note:</strong> If you want a Crimpdeq but don't have the materials or skills to build your own,
-      feel free to email me at <a href="mailto:sergio.gasquez@gmail.com">sergio.gasquez@gmail.com</a> and we can
-      discuss other options.
-    </p>
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <h2 class="book-heading" id="contact-heading">Can't build one?</h2>
+      <p class="book-text">
+        If you don't have the materials or skills to build your own, email me and we can discuss other options. Tell
+        me which country you are in, how many you would like, and what you would use them for.
+      </p>
+      <div class="actions app-actions">
+        <a class="btn btn-primary"
+          href="mailto:sergio.gasquez@gmail.com?subject=I%20would%20like%20a%20Crimpdeq&amp;body=Country%3A%0D%0AHow%20many%3A%0D%0AWhat%20I%20would%20use%20it%20for%3A%0D%0A">
+          Email me
+        </a>
+      </div>
+      <p class="book-text contact-address">
+        Or write to <a href="mailto:sergio.gasquez@gmail.com">sergio.gasquez@gmail.com</a>.
+      </p>
+    </section>
 
     <section class="book-section" aria-labelledby="book-heading">
       <h2 class="book-heading" id="book-heading">Crimpdeq Book</h2>
@@ -335,7 +373,7 @@
     </section>
 
     <div class="actions">
-      <a class="btn btn-primary" href="https://book.crimpdeq.com" target="_blank" rel="noopener noreferrer">
+      <a class="btn btn-secondary" href="https://book.crimpdeq.com" target="_blank" rel="noopener noreferrer">
         Open Crimpdeq Book
       </a>
     </div>
@@ -354,7 +392,7 @@
         The app is available on Windows, macOS, Linux, Android, and the web.
       </p>
       <div class="actions app-actions">
-        <a class="btn btn-primary" href="https://app.crimpdeq.com" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-secondary" href="https://app.crimpdeq.com" target="_blank" rel="noopener noreferrer">
           Open Crimpdeq App
         </a>
       </div>
@@ -374,7 +412,7 @@
           rel="noopener noreferrer">release</a>.
       </p>
       <div class="actions app-actions">
-        <a class="btn btn-primary" href="https://platform.crimpdeq.com" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-secondary" href="https://platform.crimpdeq.com" target="_blank" rel="noopener noreferrer">
           Open Platform Book
         </a>
       </div>
